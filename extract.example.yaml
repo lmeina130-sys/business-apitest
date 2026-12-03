@@ -1,0 +1,10 @@
+# 接口依赖参数存放文件（运行时由框架自动写入，请勿手工提交真实值）
+# 首次运行前把本文件复制为 extract.yaml，内容保持为空即可：
+#   copy extract.example.yaml extract.yaml      (Windows)
+#   cp extract.example.yaml extract.yaml        (Linux / macOS)
+#
+# 示例（由上一个接口 extract 后自动写入，格式供参考）：
+# token: xxxxxxxx
+# goodsIds:
+#   - '18382788819'
+#   - '33809635011'

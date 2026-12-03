@@ -1,0 +1,32 @@
+# ---- Python 虚拟环境 ----
+venv/
+.venv/
+env/
+
+# ---- Python 缓存与编译产物 ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# ---- IDE 配置 ----
+.idea/
+.vscode/
+
+# ---- 运行产物 ----
+logs/
+report/
+*.log
+
+# ---- 运行时敏感数据（含真实 token / cookie） ----
+extract.yaml
+
+# ---- 本地真实配置（含数据库密码，参考 config.example.ini） ----
+conf/config.ini
+
+# ---- 系统文件 ----
+.DS_Store
+Thumbs.db
+desktop.ini
